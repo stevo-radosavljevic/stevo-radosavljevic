@@ -1,6 +1,6 @@
 # Hi there, I'm Stevo! 👋
 
-## Junior IT Security Technician | Ethical Hacking & DevSecOps
+## Junior Cybersecurity Technician | Ethical Hacking & DevSecOps
 
 I am a dedicated IT Security student at Edugrade, specializing in Ethical Hacking and DevSecOps. Currently, I am applying my skills as a Cyber Security Intern at Podcastmanager.AI, where I help bridge the gap between secure development and operational excellence.
 
@@ -19,7 +19,7 @@ I am a dedicated IT Security student at Edugrade, specializing in Ethical Hackin
 - Scripting & Automation: Python, Bash, PowerShell.
 
 ### Certification Journey
-- [ ] CompTIA Security+ (Candidate - Target Date: May19th 2026)
+- [ ] CompTIA Security+ (Candidate - Target Date: May 19th 2026)
 - [x] TryHackMe Pre-Security
 - [x] Google Fundamentals of Digital Marketing
 
